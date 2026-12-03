@@ -424,3 +424,4 @@ datetime_myt,pm25_aqi,pm10_aqi,pm1_aqi,rh_percent,temp_c,wind_ms,source
 2026-12-01T04:00,62,17,29,,,,feed
 2026-12-01T19:00,98,35,75,,,,feed
 2026-12-02T21:00,70,20,47,,,,feed
+2026-12-04T01:00,37,8,18,,,,feed
