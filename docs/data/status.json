@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T10:18+08:00",
+ "generated_at": "2026-12-18T21:51+08:00",
  "school": {
   "name": "Sasana International School",
   "place": "Bandar Tasik Puteri",
@@ -52,15 +52,15 @@
   }
  ],
  "latest": {
-  "datetime": "2026-12-18T10:00",
+  "datetime": "2026-12-18T21:00",
   "values": {
-   "CA15W": 47,
-   "CA19B": 53,
-   "CA20B": 56,
-   "CA18B": 52
+   "CA15W": 38,
+   "CA19B": 51,
+   "CA20B": 55,
+   "CA18B": 47
   },
   "stations_used": 4,
-  "average": 52
+  "average": 48
  },
  "today": {
   "date": "2026-12-18",
@@ -71,47 +71,25 @@
   "next_school_day": false,
   "next_no_school_reason": "weekend",
   "values": {
-   "CA15W": null,
-   "CA19B": null,
-   "CA20B": null,
-   "CA18B": null
+   "CA15W": 46,
+   "CA19B": 53,
+   "CA20B": 56,
+   "CA18B": 51
   },
-  "stations_used": 0,
-  "average": null,
-  "reading_state": "before",
+  "stations_used": 4,
+  "average": 52,
+  "reading_state": "done",
   "school_status": "open",
-  "decision_next_day": null,
+  "decision_next_day": "open",
   "streak": 0,
-  "reason": "pending",
-  "reason_text": "The 2:00 pm reading is not taken yet.",
+  "reason": "below",
+  "reason_text": "Average is below 150. School stays open.",
   "next_date": "2026-12-19",
   "next_weekday": "Sat",
   "next_school_date": "2026-12-21"
  },
  "holidays": [],
  "daily": [
-  {
-   "date": "2026-11-18",
-   "weekday": "Wed",
-   "school_day": true,
-   "no_school_reason": null,
-   "no_school_name": null,
-   "next_school_day": true,
-   "next_no_school_reason": null,
-   "values": {
-    "CA15W": 49,
-    "CA19B": 51,
-    "CA20B": 49,
-    "CA18B": 23
-   },
-   "stations_used": 4,
-   "average": 43,
-   "school_status": "open",
-   "decision_next_day": "open",
-   "streak": 0,
-   "reason": "below",
-   "reason_text": "Average is below 150. School stays open."
-  },
   {
    "date": "2026-11-19",
    "weekday": "Thu",
@@ -744,6 +722,29 @@
    },
    "stations_used": 4,
    "average": 51,
+   "school_status": "open",
+   "decision_next_day": "open",
+   "streak": 0,
+   "reason": "below",
+   "reason_text": "Average is below 150. School stays open."
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fri",
+   "school_day": true,
+   "no_school_reason": null,
+   "no_school_name": null,
+   "next_school_day": false,
+   "next_no_school_reason": "weekend",
+   "values": {
+    "CA15W": 46,
+    "CA19B": 53,
+    "CA20B": 56,
+    "CA18B": 51
+   },
+   "stations_used": 4,
+   "average": 52,
+   "reading_state": "done",
    "school_status": "open",
    "decision_next_day": "open",
    "streak": 0,
@@ -1582,109 +1583,13 @@
   [
    "2026-12-17",
    51
+  ],
+  [
+   "2026-12-18",
+   52
   ]
  ],
  "hourly": [
-  {
-   "t": "2026-12-14T10:00",
-   "v": [
-    53,
-    56,
-    57,
-    49
-   ],
-   "avg": 54
-  },
-  {
-   "t": "2026-12-14T11:00",
-   "v": [
-    53,
-    57,
-    57,
-    51
-   ],
-   "avg": 55
-  },
-  {
-   "t": "2026-12-14T12:00",
-   "v": [
-    53,
-    57,
-    58,
-    51
-   ],
-   "avg": 55
-  },
-  {
-   "t": "2026-12-14T13:00",
-   "v": [
-    53,
-    57,
-    58,
-    52
-   ],
-   "avg": 55
-  },
-  {
-   "t": "2026-12-14T14:00",
-   "v": [
-    53,
-    57,
-    58,
-    52
-   ],
-   "avg": 55
-  },
-  {
-   "t": "2026-12-14T15:00",
-   "v": [
-    53,
-    57,
-    58,
-    52
-   ],
-   "avg": 55
-  },
-  {
-   "t": "2026-12-14T16:00",
-   "v": [
-    53,
-    57,
-    59,
-    51
-   ],
-   "avg": 55
-  },
-  {
-   "t": "2026-12-14T17:00",
-   "v": [
-    53,
-    57,
-    59,
-    50
-   ],
-   "avg": 55
-  },
-  {
-   "t": "2026-12-14T18:00",
-   "v": [
-    52,
-    57,
-    58,
-    50
-   ],
-   "avg": 54
-  },
-  {
-   "t": "2026-12-14T20:00",
-   "v": [
-    52,
-    57,
-    57,
-    48
-   ],
-   "avg": 54
-  },
   {
    "t": "2026-12-14T21:00",
    "v": [
@@ -2544,6 +2449,116 @@
     52
    ],
    "avg": 52
+  },
+  {
+   "t": "2026-12-18T11:00",
+   "v": [
+    47,
+    53,
+    56,
+    52
+   ],
+   "avg": 52
+  },
+  {
+   "t": "2026-12-18T12:00",
+   "v": [
+    48,
+    53,
+    55,
+    52
+   ],
+   "avg": 52
+  },
+  {
+   "t": "2026-12-18T13:00",
+   "v": [
+    47,
+    52,
+    55,
+    52
+   ],
+   "avg": 52
+  },
+  {
+   "t": "2026-12-18T14:00",
+   "v": [
+    46,
+    53,
+    56,
+    51
+   ],
+   "avg": 52
+  },
+  {
+   "t": "2026-12-18T15:00",
+   "v": [
+    44,
+    53,
+    56,
+    51
+   ],
+   "avg": 51
+  },
+  {
+   "t": "2026-12-18T16:00",
+   "v": [
+    43,
+    52,
+    55,
+    51
+   ],
+   "avg": 50
+  },
+  {
+   "t": "2026-12-18T17:00",
+   "v": [
+    42,
+    52,
+    55,
+    51
+   ],
+   "avg": 50
+  },
+  {
+   "t": "2026-12-18T18:00",
+   "v": [
+    40,
+    53,
+    55,
+    50
+   ],
+   "avg": 50
+  },
+  {
+   "t": "2026-12-18T19:00",
+   "v": [
+    39,
+    52,
+    56,
+    50
+   ],
+   "avg": 49
+  },
+  {
+   "t": "2026-12-18T20:00",
+   "v": [
+    37,
+    52,
+    55,
+    49
+   ],
+   "avg": 48
+  },
+  {
+   "t": "2026-12-18T21:00",
+   "v": [
+    38,
+    51,
+    55,
+    47
+   ],
+   "avg": 48
   }
  ]
 }
