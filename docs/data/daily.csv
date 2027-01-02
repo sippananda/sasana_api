@@ -90,3 +90,4 @@ date,weekday,batu_muda,petaling_jaya,shah_alam,kuala_selangor,stations_used,aver
 2026-12-30,Wed,47,56,60,52,4,54,yes,open,open,0,below
 2026-12-31,Thu,53,53,51,30,4,47,yes,open,open,0,below
 2027-01-01,Fri,56,55,57,33,4,50,yes,open,open,0,below
+2027-01-02,Sat,40,53,57,46,4,49,weekend,open,open,0,below
